@@ -1,0 +1,12 @@
+{
+  "timezone": "Europe/Kyiv",
+  "time": "09:05",
+  "currencies": [
+    "USD",
+    "EUR",
+    "PLN"
+  ],
+  "source": "https://bank.gov.ua/NBU_Exchange/exchange_site",
+  "mode": "local-only",
+  "telegram_credentials": null
+}

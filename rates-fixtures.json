@@ -1,0 +1,282 @@
+{
+  "synthetic": true,
+  "normal": {
+    "today": [
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 41.92,
+        "units": 1
+      },
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "EUR",
+        "rate_per_unit": 48.92,
+        "units": 1
+      },
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "PLN",
+        "rate_per_unit": 11.6,
+        "units": 1
+      }
+    ],
+    "previous": [
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 41.8,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "EUR",
+        "rate_per_unit": 48.97,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "PLN",
+        "rate_per_unit": 11.6,
+        "units": 1
+      }
+    ],
+    "date": "16.01.2027",
+    "previous_date": "15.01.2027"
+  },
+  "weekend_same": {
+    "today": [
+      {
+        "exchangedate": "17.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 41.92,
+        "units": 1
+      },
+      {
+        "exchangedate": "17.01.2027",
+        "cc": "EUR",
+        "rate_per_unit": 48.92,
+        "units": 1
+      },
+      {
+        "exchangedate": "17.01.2027",
+        "cc": "PLN",
+        "rate_per_unit": 11.6,
+        "units": 1
+      }
+    ],
+    "previous": [
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 41.92,
+        "units": 1
+      },
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "EUR",
+        "rate_per_unit": 48.92,
+        "units": 1
+      },
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "PLN",
+        "rate_per_unit": 11.6,
+        "units": 1
+      }
+    ],
+    "date": "17.01.2027",
+    "previous_date": "16.01.2027"
+  },
+  "missing": {
+    "today": [
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 41.92,
+        "units": 1
+      },
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "EUR",
+        "rate_per_unit": 48.92,
+        "units": 1
+      }
+    ],
+    "previous": [
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 41.8,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "EUR",
+        "rate_per_unit": 48.97,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "PLN",
+        "rate_per_unit": 11.6,
+        "units": 1
+      }
+    ]
+  },
+  "duplicate": {
+    "today": [
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 41.92,
+        "units": 1
+      },
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "EUR",
+        "rate_per_unit": 48.92,
+        "units": 1
+      },
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "PLN",
+        "rate_per_unit": 11.6,
+        "units": 1
+      },
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 41.92,
+        "units": 1
+      }
+    ],
+    "previous": [
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 41.8,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "EUR",
+        "rate_per_unit": 48.97,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "PLN",
+        "rate_per_unit": 11.6,
+        "units": 1
+      }
+    ]
+  },
+  "stale": {
+    "today": [
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 41.8,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "EUR",
+        "rate_per_unit": 48.97,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "PLN",
+        "rate_per_unit": 11.6,
+        "units": 1
+      }
+    ],
+    "previous": [
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 41.8,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "EUR",
+        "rate_per_unit": 48.97,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "PLN",
+        "rate_per_unit": 11.6,
+        "units": 1
+      }
+    ]
+  },
+  "invalid": {
+    "today": [
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 0,
+        "units": 1
+      },
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "EUR",
+        "rate_per_unit": 48.92,
+        "units": 1
+      },
+      {
+        "exchangedate": "16.01.2027",
+        "cc": "PLN",
+        "rate_per_unit": 11.6,
+        "units": 1
+      }
+    ],
+    "previous": [
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 41.8,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "EUR",
+        "rate_per_unit": 48.97,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "PLN",
+        "rate_per_unit": 11.6,
+        "units": 1
+      }
+    ]
+  },
+  "unavailable": {
+    "today": null,
+    "previous": [
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "USD",
+        "rate_per_unit": 41.8,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "EUR",
+        "rate_per_unit": 48.97,
+        "units": 1
+      },
+      {
+        "exchangedate": "15.01.2027",
+        "cc": "PLN",
+        "rate_per_unit": 11.6,
+        "units": 1
+      }
+    ]
+  }
+}
